@@ -1,0 +1,90 @@
+[
+  {
+    "name": "Strong sustainability idea",
+    "input": {
+      "hackathon_theme": "Sustainability and Climate Action",
+      "judging_criteria": "Innovation, Impact, Technical Excellence, Demo Quality",
+      "project_idea": "A mobile app that helps users track their carbon footprint by scanning product barcodes. The app uses a database of products to show environmental impact scores, suggests sustainable alternatives, and gamifies eco-friendly choices with rewards and challenges. Users can compete with friends and join community challenges.",
+      "team_skills": "Python, React Native, Machine Learning, Data Science, API Development",
+      "time_limit_hours": 24
+    },
+    "expected_notes": "Should score high on technical depth and impact due to clear problem statement and relevant keywords"
+  },
+  {
+    "name": "Vague idea - low specificity",
+    "input": {
+      "hackathon_theme": "AI for Good",
+      "judging_criteria": "Innovation and feasibility",
+      "project_idea": "We want to use AI to help people.",
+      "team_skills": "Some coding",
+      "time_limit_hours": 24
+    },
+    "expected_notes": "Should score low on idea_strength and technical_depth due to vagueness"
+  },
+  {
+    "name": "Health tech with clear MVP",
+    "input": {
+      "hackathon_theme": "Health Tech Innovation",
+      "judging_criteria": "Impact, Feasibility, User Experience",
+      "project_idea": "Telemedicine platform for rural areas with video consultations, prescription management, and health record storage. MVP includes basic video calls and appointment scheduling. Built with HIPAA compliance in mind.",
+      "team_skills": "Full Stack Development, WebRTC, PostgreSQL, React, Node.js, Healthcare IT",
+      "time_limit_hours": 48
+    },
+    "expected_notes": "Should score well on feasibility and demo_clarity with clear MVP scope"
+  },
+  {
+    "name": "Overly ambitious project",
+    "input": {
+      "hackathon_theme": "Future of Transportation",
+      "judging_criteria": "Innovation, Technical Difficulty",
+      "project_idea": "Revolutionary autonomous vehicle navigation system using advanced computer vision and deep learning to achieve unprecedented safety levels. Will process millions of data points in real-time and scale to billions of users globally.",
+      "team_skills": "Python",
+      "time_limit_hours": 24
+    },
+    "expected_notes": "Should have low feasibility score due to complexity keywords and limited skills/time"
+  },
+  {
+    "name": "Education project with social impact",
+    "input": {
+      "hackathon_theme": "Education for All",
+      "judging_criteria": "Social Impact, Accessibility, Innovation",
+      "project_idea": "Online learning platform for underprivileged students in developing countries. Features offline mode, low-bandwidth optimization, multilingual support, and peer tutoring. Partners with local NGOs for content distribution.",
+      "team_skills": "Web Development, UI/UX Design, Mobile Apps, Education Technology",
+      "time_limit_hours": 36
+    },
+    "expected_notes": "Should score high on impact due to social good keywords"
+  },
+  {
+    "name": "Simple utility tool",
+    "input": {
+      "hackathon_theme": "Productivity Hacks",
+      "judging_criteria": "Usefulness, Simplicity, Demo Quality",
+      "project_idea": "Browser extension that blocks distracting websites during work hours. Users can set schedules, whitelist sites, and track productivity stats. Simple clean interface.",
+      "team_skills": "JavaScript, Chrome Extension API, HTML/CSS",
+      "time_limit_hours": 12
+    },
+    "expected_notes": "Moderate scores, good feasibility for short time limit"
+  },
+  {
+    "name": "Blockchain without clear purpose",
+    "input": {
+      "hackathon_theme": "FinTech",
+      "judging_criteria": "Innovation, Technical Implementation",
+      "project_idea": "Blockchain-based solution for everything. Decentralized, secure, immutable ledger for all transactions.",
+      "team_skills": "Solidity, Web3, Smart Contracts",
+      "time_limit_hours": 24
+    },
+    "expected_notes": "Low idea_strength due to buzzword-heavy but vague description"
+  },
+  {
+    "name": "Well-scoped hackathon project",
+    "input": {
+      "hackathon_theme": "Smart Cities",
+      "judging_criteria": "Innovation, Impact, Technical Excellence, Presentation",
+      "project_idea": "IoT dashboard for monitoring air quality in urban areas. Sensors collect PM2.5 and CO2 data, displayed on a real-time map. Citizens receive alerts when pollution exceeds safe levels. Dashboard built with React and D3.js, backend uses FastAPI and TimescaleDB.",
+      "team_skills": "Python, React, IoT, Data Visualization, REST APIs, Database Design",
+      "time_limit_hours": 24
+    },
+    "expected_notes": "Should score well across most metrics - specific, technical, demo-able"
+  }
+]
