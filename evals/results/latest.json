@@ -1,0 +1,1092 @@
+{
+  "timestamp": "2026-06-04T14:30:46.111296",
+  "model_info": {
+    "model_type": "baseline-rubric-v1",
+    "version": "hackathon-v1"
+  },
+  "summary": {
+    "total_cases": 15,
+    "passed_schema_checks": 15,
+    "failed_schema_checks": 0,
+    "passed_with_expected_scores": 5,
+    "average_overall_score": 44.5,
+    "suspicious_cases": [
+      {
+        "name": "strong_ai_project",
+        "reasons": [
+          "overall_score=55 below expected minimum 70"
+        ]
+      },
+      {
+        "name": "sustainability_idea",
+        "reasons": [
+          "overall_score=50 below expected minimum 60"
+        ]
+      },
+      {
+        "name": "education_idea",
+        "reasons": [
+          "overall_score=47 below expected minimum 65"
+        ]
+      },
+      {
+        "name": "health_idea",
+        "reasons": [
+          "overall_score=58 below expected minimum 65"
+        ]
+      },
+      {
+        "name": "strong_team_skill_match",
+        "reasons": [
+          "overall_score=55 below expected minimum 70"
+        ]
+      },
+      {
+        "name": "solid_mvp_focused",
+        "reasons": [
+          "overall_score=44 below expected minimum 55"
+        ]
+      },
+      {
+        "name": "social_impact_strong",
+        "reasons": [
+          "overall_score=52 below expected minimum 70"
+        ]
+      }
+    ],
+    "failed_cases": [],
+    "known_limitations": [
+      "Heuristic scoring, not ML/AI",
+      "Keyword-based analysis can be gamed",
+      "No semantic understanding",
+      "Score expectations are rough estimates",
+      "Cannot validate actual problem/solution viability"
+    ]
+  },
+  "detailed_results": [
+    {
+      "id": 1,
+      "name": "strong_ai_project",
+      "passed_schema": true,
+      "schema_errors": [],
+      "scores": {
+        "overall_score": 55,
+        "idea_strength": 46,
+        "technical_depth": 76,
+        "demo_clarity": 66,
+        "feasibility": 80,
+        "impact": 6
+      },
+      "expected_min_score": 70,
+      "expected_max_score": null,
+      "score_in_range": false,
+      "should_fail": false,
+      "actually_failed": false,
+      "error_message": null,
+      "suspicious": [
+        "overall_score=55 below expected minimum 70"
+      ],
+      "raw_result": {
+        "success": true,
+        "result": {
+          "overall_score": 55,
+          "idea_strength": 46,
+          "technical_depth": 76,
+          "demo_clarity": 66,
+          "feasibility": 80,
+          "impact": 6,
+          "brutal_feedback": "Idea has merit but requires significant work. Articulate the problem and beneficiaries more clearly.",
+          "risks": [
+            "Hardware dependencies add complexity",
+            "App store approval may delay demo"
+          ],
+          "mvp_plan": [
+            "Day 1: Plan architecture, set up repo, define MVP scope",
+            "Day 1: Implement backend/core logic",
+            "Day 2: Build frontend/interface",
+            "Day 2: Integrate components, test end-to-end",
+            "Day 2: Polish UI, prepare demo and documentation"
+          ],
+          "what_to_build_first": [
+            "Validate the core problem with potential users",
+            "Research existing solutions and competitors",
+            "Define the smallest viable version",
+            "Sketch the user flow or architecture",
+            "Set up development environment"
+          ],
+          "judge_questions": [
+            "What problem are you solving and for whom?",
+            "How is this different from existing solutions?",
+            "What would you build next with more time?",
+            "How did you validate this is a real problem?",
+            "What was the biggest technical challenge?"
+          ],
+          "limitations": [
+            "Baseline heuristic scoring, not AI-powered analysis",
+            "Scores are estimates, not validated metrics",
+            "Does not account for team dynamics or execution ability",
+            "May miss domain-specific nuances"
+          ]
+        },
+        "model_info": {
+          "model_type": "baseline-rubric-v1",
+          "version": "hackathon-v1"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "name": "vague_project",
+      "passed_schema": true,
+      "schema_errors": [],
+      "scores": {
+        "overall_score": 22,
+        "idea_strength": 5,
+        "technical_depth": 10,
+        "demo_clarity": 40,
+        "feasibility": 55,
+        "impact": 0
+      },
+      "expected_min_score": 0,
+      "expected_max_score": 40,
+      "score_in_range": true,
+      "should_fail": false,
+      "actually_failed": false,
+      "error_message": null,
+      "suspicious": [],
+      "raw_result": {
+        "success": true,
+        "result": {
+          "overall_score": 22,
+          "idea_strength": 5,
+          "technical_depth": 10,
+          "demo_clarity": 40,
+          "feasibility": 55,
+          "impact": 0,
+          "brutal_feedback": "Idea needs substantial rethinking or pivoting. Add more technical substance to stand out. Define a clearer demo or prototype goal. Articulate the problem and beneficiaries more clearly.",
+          "risks": [
+            "Idea description is vague - needs more specificity"
+          ],
+          "mvp_plan": [
+            "Set up project structure and dependencies",
+            "Build core feature (one thing that works)",
+            "Create simple frontend/interface",
+            "Test the main user flow",
+            "Prepare demo and pitch"
+          ],
+          "what_to_build_first": [
+            "Validate the core problem with potential users",
+            "Research existing solutions and competitors",
+            "Define the smallest viable version",
+            "Sketch the user flow or architecture",
+            "Set up development environment"
+          ],
+          "judge_questions": [
+            "What problem are you solving and for whom?",
+            "How is this different from existing solutions?",
+            "What would you build next with more time?",
+            "How did you validate this is a real problem?",
+            "What was the biggest technical challenge?"
+          ],
+          "limitations": [
+            "Baseline heuristic scoring, not AI-powered analysis",
+            "Scores are estimates, not validated metrics",
+            "Does not account for team dynamics or execution ability",
+            "May miss domain-specific nuances"
+          ]
+        },
+        "model_info": {
+          "model_type": "baseline-rubric-v1",
+          "version": "hackathon-v1"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "name": "sustainability_idea",
+      "passed_schema": true,
+      "schema_errors": [],
+      "scores": {
+        "overall_score": 50,
+        "idea_strength": 57,
+        "technical_depth": 58,
+        "demo_clarity": 48,
+        "feasibility": 70,
+        "impact": 14
+      },
+      "expected_min_score": 60,
+      "expected_max_score": null,
+      "score_in_range": false,
+      "should_fail": false,
+      "actually_failed": false,
+      "error_message": null,
+      "suspicious": [
+        "overall_score=50 below expected minimum 60"
+      ],
+      "raw_result": {
+        "success": true,
+        "result": {
+          "overall_score": 50,
+          "idea_strength": 57,
+          "technical_depth": 58,
+          "demo_clarity": 48,
+          "feasibility": 70,
+          "impact": 14,
+          "brutal_feedback": "Idea has merit but requires significant work. Define a clearer demo or prototype goal. Articulate the problem and beneficiaries more clearly.",
+          "risks": [
+            "No major risks identified"
+          ],
+          "mvp_plan": [
+            "Day 1: Plan architecture, set up repo, define MVP scope",
+            "Day 1: Implement backend/core logic",
+            "Day 2: Build frontend/interface",
+            "Day 2: Integrate components, test end-to-end",
+            "Day 2: Polish UI, prepare demo and documentation"
+          ],
+          "what_to_build_first": [
+            "Validate the core problem with potential users",
+            "Research existing solutions and competitors",
+            "Define the smallest viable version",
+            "Sketch the user flow or architecture",
+            "Set up development environment"
+          ],
+          "judge_questions": [
+            "What problem are you solving and for whom?",
+            "How is this different from existing solutions?",
+            "What would you build next with more time?",
+            "How did you validate this is a real problem?",
+            "What was the biggest technical challenge?"
+          ],
+          "limitations": [
+            "Baseline heuristic scoring, not AI-powered analysis",
+            "Scores are estimates, not validated metrics",
+            "Does not account for team dynamics or execution ability",
+            "May miss domain-specific nuances"
+          ]
+        },
+        "model_info": {
+          "model_type": "baseline-rubric-v1",
+          "version": "hackathon-v1"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "name": "education_idea",
+      "passed_schema": true,
+      "schema_errors": [],
+      "scores": {
+        "overall_score": 47,
+        "idea_strength": 46,
+        "technical_depth": 46,
+        "demo_clarity": 58,
+        "feasibility": 80,
+        "impact": 0
+      },
+      "expected_min_score": 65,
+      "expected_max_score": null,
+      "score_in_range": false,
+      "should_fail": false,
+      "actually_failed": false,
+      "error_message": null,
+      "suspicious": [
+        "overall_score=47 below expected minimum 65"
+      ],
+      "raw_result": {
+        "success": true,
+        "result": {
+          "overall_score": 47,
+          "idea_strength": 46,
+          "technical_depth": 46,
+          "demo_clarity": 58,
+          "feasibility": 80,
+          "impact": 0,
+          "brutal_feedback": "Idea has merit but requires significant work. Articulate the problem and beneficiaries more clearly.",
+          "risks": [
+            "Team may face learning curve"
+          ],
+          "mvp_plan": [
+            "Day 1: Plan architecture, set up repo, define MVP scope",
+            "Day 1: Implement backend/core logic",
+            "Day 2: Build frontend/interface",
+            "Day 2: Integrate components, test end-to-end",
+            "Day 2: Polish UI, prepare demo and documentation"
+          ],
+          "what_to_build_first": [
+            "Validate the core problem with potential users",
+            "Research existing solutions and competitors",
+            "Define the smallest viable version",
+            "Sketch the user flow or architecture",
+            "Set up development environment"
+          ],
+          "judge_questions": [
+            "What problem are you solving and for whom?",
+            "How is this different from existing solutions?",
+            "What would you build next with more time?",
+            "How did you validate this is a real problem?",
+            "What was the biggest technical challenge?"
+          ],
+          "limitations": [
+            "Baseline heuristic scoring, not AI-powered analysis",
+            "Scores are estimates, not validated metrics",
+            "Does not account for team dynamics or execution ability",
+            "May miss domain-specific nuances"
+          ]
+        },
+        "model_info": {
+          "model_type": "baseline-rubric-v1",
+          "version": "hackathon-v1"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "name": "health_idea",
+      "passed_schema": true,
+      "schema_errors": [],
+      "scores": {
+        "overall_score": 58,
+        "idea_strength": 52,
+        "technical_depth": 58,
+        "demo_clarity": 66,
+        "feasibility": 90,
+        "impact": 22
+      },
+      "expected_min_score": 65,
+      "expected_max_score": null,
+      "score_in_range": false,
+      "should_fail": false,
+      "actually_failed": false,
+      "error_message": null,
+      "suspicious": [
+        "overall_score=58 below expected minimum 65"
+      ],
+      "raw_result": {
+        "success": true,
+        "result": {
+          "overall_score": 58,
+          "idea_strength": 52,
+          "technical_depth": 58,
+          "demo_clarity": 66,
+          "feasibility": 90,
+          "impact": 22,
+          "brutal_feedback": "Idea has merit but requires significant work. Articulate the problem and beneficiaries more clearly.",
+          "risks": [
+            "Data privacy/security considerations needed"
+          ],
+          "mvp_plan": [
+            "Phase 1: Requirements gathering and architecture design",
+            "Phase 2: Core backend development",
+            "Phase 3: Frontend/interface development",
+            "Phase 4: Integration and testing",
+            "Phase 5: Polish, documentation, and demo preparation"
+          ],
+          "what_to_build_first": [
+            "Validate the core problem with potential users",
+            "Research existing solutions and competitors",
+            "Define the smallest viable version",
+            "Sketch the user flow or architecture",
+            "Set up development environment"
+          ],
+          "judge_questions": [
+            "What problem are you solving and for whom?",
+            "How is this different from existing solutions?",
+            "What would you build next with more time?",
+            "How did you validate this is a real problem?",
+            "What was the biggest technical challenge?"
+          ],
+          "limitations": [
+            "Baseline heuristic scoring, not AI-powered analysis",
+            "Scores are estimates, not validated metrics",
+            "Does not account for team dynamics or execution ability",
+            "May miss domain-specific nuances"
+          ]
+        },
+        "model_info": {
+          "model_type": "baseline-rubric-v1",
+          "version": "hackathon-v1"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "name": "no_clear_demo",
+      "passed_schema": true,
+      "schema_errors": [],
+      "scores": {
+        "overall_score": 37,
+        "idea_strength": 20,
+        "technical_depth": 43,
+        "demo_clarity": 56,
+        "feasibility": 65,
+        "impact": 0
+      },
+      "expected_min_score": 20,
+      "expected_max_score": 60,
+      "score_in_range": true,
+      "should_fail": false,
+      "actually_failed": false,
+      "error_message": null,
+      "suspicious": [],
+      "raw_result": {
+        "success": true,
+        "result": {
+          "overall_score": 37,
+          "idea_strength": 20,
+          "technical_depth": 43,
+          "demo_clarity": 56,
+          "feasibility": 65,
+          "impact": 0,
+          "brutal_feedback": "Idea needs substantial rethinking or pivoting. Articulate the problem and beneficiaries more clearly.",
+          "risks": [
+            "No major risks identified"
+          ],
+          "mvp_plan": [
+            "Set up project structure and dependencies",
+            "Build core feature (one thing that works)",
+            "Create simple frontend/interface",
+            "Test the main user flow",
+            "Prepare demo and pitch"
+          ],
+          "what_to_build_first": [
+            "Validate the core problem with potential users",
+            "Research existing solutions and competitors",
+            "Define the smallest viable version",
+            "Sketch the user flow or architecture",
+            "Set up development environment"
+          ],
+          "judge_questions": [
+            "What problem are you solving and for whom?",
+            "How is this different from existing solutions?",
+            "What would you build next with more time?",
+            "How did you validate this is a real problem?",
+            "What was the biggest technical challenge?"
+          ],
+          "limitations": [
+            "Baseline heuristic scoring, not AI-powered analysis",
+            "Scores are estimates, not validated metrics",
+            "Does not account for team dynamics or execution ability",
+            "May miss domain-specific nuances"
+          ]
+        },
+        "model_info": {
+          "model_type": "baseline-rubric-v1",
+          "version": "hackathon-v1"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "name": "too_complex_24h",
+      "passed_schema": true,
+      "schema_errors": [],
+      "scores": {
+        "overall_score": 37,
+        "idea_strength": 30,
+        "technical_depth": 43,
+        "demo_clarity": 40,
+        "feasibility": 60,
+        "impact": 8
+      },
+      "expected_min_score": 15,
+      "expected_max_score": 50,
+      "score_in_range": true,
+      "should_fail": false,
+      "actually_failed": false,
+      "error_message": null,
+      "suspicious": [],
+      "raw_result": {
+        "success": true,
+        "result": {
+          "overall_score": 37,
+          "idea_strength": 30,
+          "technical_depth": 43,
+          "demo_clarity": 40,
+          "feasibility": 60,
+          "impact": 8,
+          "brutal_feedback": "Idea needs substantial rethinking or pivoting. Define a clearer demo or prototype goal. Articulate the problem and beneficiaries more clearly.",
+          "risks": [
+            "Team may face learning curve",
+            "Scaling concerns may arise",
+            "Data privacy/security considerations needed",
+            "Real-time requirements increase complexity"
+          ],
+          "mvp_plan": [
+            "Set up project structure and dependencies",
+            "Build core feature (one thing that works)",
+            "Create simple frontend/interface",
+            "Test the main user flow",
+            "Prepare demo and pitch"
+          ],
+          "what_to_build_first": [
+            "Validate the core problem with potential users",
+            "Research existing solutions and competitors",
+            "Define the smallest viable version",
+            "Sketch the user flow or architecture",
+            "Set up development environment"
+          ],
+          "judge_questions": [
+            "What problem are you solving and for whom?",
+            "How is this different from existing solutions?",
+            "What would you build next with more time?",
+            "How did you validate this is a real problem?",
+            "What was the biggest technical challenge?"
+          ],
+          "limitations": [
+            "Baseline heuristic scoring, not AI-powered analysis",
+            "Scores are estimates, not validated metrics",
+            "Does not account for team dynamics or execution ability",
+            "May miss domain-specific nuances"
+          ]
+        },
+        "model_info": {
+          "model_type": "baseline-rubric-v1",
+          "version": "hackathon-v1"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "name": "strong_team_skill_match",
+      "passed_schema": true,
+      "schema_errors": [],
+      "scores": {
+        "overall_score": 55,
+        "idea_strength": 46,
+        "technical_depth": 76,
+        "demo_clarity": 58,
+        "feasibility": 90,
+        "impact": 0
+      },
+      "expected_min_score": 70,
+      "expected_max_score": null,
+      "score_in_range": false,
+      "should_fail": false,
+      "actually_failed": false,
+      "error_message": null,
+      "suspicious": [
+        "overall_score=55 below expected minimum 70"
+      ],
+      "raw_result": {
+        "success": true,
+        "result": {
+          "overall_score": 55,
+          "idea_strength": 46,
+          "technical_depth": 76,
+          "demo_clarity": 58,
+          "feasibility": 90,
+          "impact": 0,
+          "brutal_feedback": "Idea has merit but requires significant work. Articulate the problem and beneficiaries more clearly.",
+          "risks": [
+            "App store approval may delay demo"
+          ],
+          "mvp_plan": [
+            "Day 1: Plan architecture, set up repo, define MVP scope",
+            "Day 1: Implement backend/core logic",
+            "Day 2: Build frontend/interface",
+            "Day 2: Integrate components, test end-to-end",
+            "Day 2: Polish UI, prepare demo and documentation"
+          ],
+          "what_to_build_first": [
+            "Validate the core problem with potential users",
+            "Research existing solutions and competitors",
+            "Define the smallest viable version",
+            "Sketch the user flow or architecture",
+            "Set up development environment"
+          ],
+          "judge_questions": [
+            "What problem are you solving and for whom?",
+            "How is this different from existing solutions?",
+            "What would you build next with more time?",
+            "How did you validate this is a real problem?",
+            "What was the biggest technical challenge?"
+          ],
+          "limitations": [
+            "Baseline heuristic scoring, not AI-powered analysis",
+            "Scores are estimates, not validated metrics",
+            "Does not account for team dynamics or execution ability",
+            "May miss domain-specific nuances"
+          ]
+        },
+        "model_info": {
+          "model_type": "baseline-rubric-v1",
+          "version": "hackathon-v1"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "name": "weak_team_skill_match",
+      "passed_schema": true,
+      "schema_errors": [],
+      "scores": {
+        "overall_score": 41,
+        "idea_strength": 36,
+        "technical_depth": 31,
+        "demo_clarity": 50,
+        "feasibility": 75,
+        "impact": 8
+      },
+      "expected_min_score": 10,
+      "expected_max_score": 45,
+      "score_in_range": true,
+      "should_fail": false,
+      "actually_failed": false,
+      "error_message": null,
+      "suspicious": [],
+      "raw_result": {
+        "success": true,
+        "result": {
+          "overall_score": 41,
+          "idea_strength": 36,
+          "technical_depth": 31,
+          "demo_clarity": 50,
+          "feasibility": 75,
+          "impact": 8,
+          "brutal_feedback": "Idea has merit but requires significant work. Add more technical substance to stand out. Articulate the problem and beneficiaries more clearly.",
+          "risks": [
+            "No major risks identified"
+          ],
+          "mvp_plan": [
+            "Day 1: Plan architecture, set up repo, define MVP scope",
+            "Day 1: Implement backend/core logic",
+            "Day 2: Build frontend/interface",
+            "Day 2: Integrate components, test end-to-end",
+            "Day 2: Polish UI, prepare demo and documentation"
+          ],
+          "what_to_build_first": [
+            "Validate the core problem with potential users",
+            "Research existing solutions and competitors",
+            "Define the smallest viable version",
+            "Sketch the user flow or architecture",
+            "Set up development environment"
+          ],
+          "judge_questions": [
+            "What problem are you solving and for whom?",
+            "How is this different from existing solutions?",
+            "What would you build next with more time?",
+            "How did you validate this is a real problem?",
+            "What was the biggest technical challenge?"
+          ],
+          "limitations": [
+            "Baseline heuristic scoring, not AI-powered analysis",
+            "Scores are estimates, not validated metrics",
+            "Does not account for team dynamics or execution ability",
+            "May miss domain-specific nuances"
+          ]
+        },
+        "model_info": {
+          "model_type": "baseline-rubric-v1",
+          "version": "hackathon-v1"
+        }
+      }
+    },
+    {
+      "id": 10,
+      "name": "empty_project_idea",
+      "passed_schema": true,
+      "schema_errors": [],
+      "scores": {
+        "overall_score": 21,
+        "idea_strength": 0,
+        "technical_depth": 10,
+        "demo_clarity": 40,
+        "feasibility": 55,
+        "impact": 0
+      },
+      "expected_min_score": null,
+      "expected_max_score": null,
+      "score_in_range": null,
+      "should_fail": true,
+      "actually_failed": false,
+      "error_message": "Expected validation error but got success",
+      "suspicious": [],
+      "raw_result": {
+        "success": true,
+        "result": {
+          "overall_score": 21,
+          "idea_strength": 0,
+          "technical_depth": 10,
+          "demo_clarity": 40,
+          "feasibility": 55,
+          "impact": 0,
+          "brutal_feedback": "Idea needs substantial rethinking or pivoting. Add more technical substance to stand out. Define a clearer demo or prototype goal. Articulate the problem and beneficiaries more clearly.",
+          "risks": [
+            "Idea description is vague - needs more specificity"
+          ],
+          "mvp_plan": [
+            "Set up project structure and dependencies",
+            "Build core feature (one thing that works)",
+            "Create simple frontend/interface",
+            "Test the main user flow",
+            "Prepare demo and pitch"
+          ],
+          "what_to_build_first": [
+            "Validate the core problem with potential users",
+            "Research existing solutions and competitors",
+            "Define the smallest viable version",
+            "Sketch the user flow or architecture",
+            "Set up development environment"
+          ],
+          "judge_questions": [
+            "What problem are you solving and for whom?",
+            "How is this different from existing solutions?",
+            "What would you build next with more time?",
+            "How did you validate this is a real problem?",
+            "What was the biggest technical challenge?"
+          ],
+          "limitations": [
+            "Baseline heuristic scoring, not AI-powered analysis",
+            "Scores are estimates, not validated metrics",
+            "Does not account for team dynamics or execution ability",
+            "May miss domain-specific nuances"
+          ]
+        },
+        "model_info": {
+          "model_type": "baseline-rubric-v1",
+          "version": "hackathon-v1"
+        }
+      }
+    },
+    {
+      "id": 11,
+      "name": "whitespace_only_inputs",
+      "passed_schema": true,
+      "schema_errors": [],
+      "scores": {
+        "overall_score": 19,
+        "idea_strength": 0,
+        "technical_depth": 0,
+        "demo_clarity": 40,
+        "feasibility": 55,
+        "impact": 0
+      },
+      "expected_min_score": null,
+      "expected_max_score": null,
+      "score_in_range": null,
+      "should_fail": true,
+      "actually_failed": false,
+      "error_message": "Expected validation error but got success",
+      "suspicious": [],
+      "raw_result": {
+        "success": true,
+        "result": {
+          "overall_score": 19,
+          "idea_strength": 0,
+          "technical_depth": 0,
+          "demo_clarity": 40,
+          "feasibility": 55,
+          "impact": 0,
+          "brutal_feedback": "Idea needs substantial rethinking or pivoting. Add more technical substance to stand out. Define a clearer demo or prototype goal. Articulate the problem and beneficiaries more clearly.",
+          "risks": [
+            "Idea description is vague - needs more specificity"
+          ],
+          "mvp_plan": [
+            "Set up project structure and dependencies",
+            "Build core feature (one thing that works)",
+            "Create simple frontend/interface",
+            "Test the main user flow",
+            "Prepare demo and pitch"
+          ],
+          "what_to_build_first": [
+            "Validate the core problem with potential users",
+            "Research existing solutions and competitors",
+            "Define the smallest viable version",
+            "Sketch the user flow or architecture",
+            "Set up development environment"
+          ],
+          "judge_questions": [
+            "What problem are you solving and for whom?",
+            "How is this different from existing solutions?",
+            "What would you build next with more time?",
+            "How did you validate this is a real problem?",
+            "What was the biggest technical challenge?"
+          ],
+          "limitations": [
+            "Baseline heuristic scoring, not AI-powered analysis",
+            "Scores are estimates, not validated metrics",
+            "Does not account for team dynamics or execution ability",
+            "May miss domain-specific nuances"
+          ]
+        },
+        "model_info": {
+          "model_type": "baseline-rubric-v1",
+          "version": "hackathon-v1"
+        }
+      }
+    },
+    {
+      "id": 12,
+      "name": "missing_required_field",
+      "passed_schema": true,
+      "schema_errors": [],
+      "scores": {
+        "overall_score": 21,
+        "idea_strength": 3,
+        "technical_depth": 0,
+        "demo_clarity": 48,
+        "feasibility": 55,
+        "impact": 0
+      },
+      "expected_min_score": null,
+      "expected_max_score": null,
+      "score_in_range": null,
+      "should_fail": true,
+      "actually_failed": false,
+      "error_message": "Expected validation error but got success",
+      "suspicious": [],
+      "raw_result": {
+        "success": true,
+        "result": {
+          "overall_score": 21,
+          "idea_strength": 3,
+          "technical_depth": 0,
+          "demo_clarity": 48,
+          "feasibility": 55,
+          "impact": 0,
+          "brutal_feedback": "Idea needs substantial rethinking or pivoting. Add more technical substance to stand out. Define a clearer demo or prototype goal. Articulate the problem and beneficiaries more clearly.",
+          "risks": [
+            "Idea description is vague - needs more specificity"
+          ],
+          "mvp_plan": [
+            "Set up project structure and dependencies",
+            "Build core feature (one thing that works)",
+            "Create simple frontend/interface",
+            "Test the main user flow",
+            "Prepare demo and pitch"
+          ],
+          "what_to_build_first": [
+            "Validate the core problem with potential users",
+            "Research existing solutions and competitors",
+            "Define the smallest viable version",
+            "Sketch the user flow or architecture",
+            "Set up development environment"
+          ],
+          "judge_questions": [
+            "What problem are you solving and for whom?",
+            "How is this different from existing solutions?",
+            "What would you build next with more time?",
+            "How did you validate this is a real problem?",
+            "What was the biggest technical challenge?"
+          ],
+          "limitations": [
+            "Baseline heuristic scoring, not AI-powered analysis",
+            "Scores are estimates, not validated metrics",
+            "Does not account for team dynamics or execution ability",
+            "May miss domain-specific nuances"
+          ]
+        },
+        "model_info": {
+          "model_type": "baseline-rubric-v1",
+          "version": "hackathon-v1"
+        }
+      }
+    },
+    {
+      "id": 13,
+      "name": "solid_mvp_focused",
+      "passed_schema": true,
+      "schema_errors": [],
+      "scores": {
+        "overall_score": 44,
+        "idea_strength": 57,
+        "technical_depth": 37,
+        "demo_clarity": 77,
+        "feasibility": 50,
+        "impact": 6
+      },
+      "expected_min_score": 55,
+      "expected_max_score": null,
+      "score_in_range": false,
+      "should_fail": false,
+      "actually_failed": false,
+      "error_message": null,
+      "suspicious": [
+        "overall_score=44 below expected minimum 55"
+      ],
+      "raw_result": {
+        "success": true,
+        "result": {
+          "overall_score": 44,
+          "idea_strength": 57,
+          "technical_depth": 37,
+          "demo_clarity": 77,
+          "feasibility": 50,
+          "impact": 6,
+          "brutal_feedback": "Idea has merit but requires significant work. Add more technical substance to stand out. Articulate the problem and beneficiaries more clearly.",
+          "risks": [
+            "Very short timeframe (12h) limits what can be built"
+          ],
+          "mvp_plan": [
+            "Define absolute minimum feature set",
+            "Create basic UI/mockup",
+            "Implement core functionality only",
+            "Prepare demo script"
+          ],
+          "what_to_build_first": [
+            "Validate the core problem with potential users",
+            "Research existing solutions and competitors",
+            "Define the smallest viable version",
+            "Sketch the user flow or architecture",
+            "Set up development environment"
+          ],
+          "judge_questions": [
+            "What problem are you solving and for whom?",
+            "How is this different from existing solutions?",
+            "What would you build next with more time?",
+            "How did you validate this is a real problem?",
+            "What was the biggest technical challenge?"
+          ],
+          "limitations": [
+            "Baseline heuristic scoring, not AI-powered analysis",
+            "Scores are estimates, not validated metrics",
+            "Does not account for team dynamics or execution ability",
+            "May miss domain-specific nuances"
+          ]
+        },
+        "model_info": {
+          "model_type": "baseline-rubric-v1",
+          "version": "hackathon-v1"
+        }
+      }
+    },
+    {
+      "id": 14,
+      "name": "social_impact_strong",
+      "passed_schema": true,
+      "schema_errors": [],
+      "scores": {
+        "overall_score": 52,
+        "idea_strength": 58,
+        "technical_depth": 46,
+        "demo_clarity": 58,
+        "feasibility": 80,
+        "impact": 16
+      },
+      "expected_min_score": 70,
+      "expected_max_score": null,
+      "score_in_range": false,
+      "should_fail": false,
+      "actually_failed": false,
+      "error_message": null,
+      "suspicious": [
+        "overall_score=52 below expected minimum 70"
+      ],
+      "raw_result": {
+        "success": true,
+        "result": {
+          "overall_score": 52,
+          "idea_strength": 58,
+          "technical_depth": 46,
+          "demo_clarity": 58,
+          "feasibility": 80,
+          "impact": 16,
+          "brutal_feedback": "Idea has merit but requires significant work. Articulate the problem and beneficiaries more clearly.",
+          "risks": [
+            "No major risks identified"
+          ],
+          "mvp_plan": [
+            "Day 1: Plan architecture, set up repo, define MVP scope",
+            "Day 1: Implement backend/core logic",
+            "Day 2: Build frontend/interface",
+            "Day 2: Integrate components, test end-to-end",
+            "Day 2: Polish UI, prepare demo and documentation"
+          ],
+          "what_to_build_first": [
+            "Validate the core problem with potential users",
+            "Research existing solutions and competitors",
+            "Define the smallest viable version",
+            "Sketch the user flow or architecture",
+            "Set up development environment"
+          ],
+          "judge_questions": [
+            "What problem are you solving and for whom?",
+            "How is this different from existing solutions?",
+            "What would you build next with more time?",
+            "How did you validate this is a real problem?",
+            "What was the biggest technical challenge?"
+          ],
+          "limitations": [
+            "Baseline heuristic scoring, not AI-powered analysis",
+            "Scores are estimates, not validated metrics",
+            "Does not account for team dynamics or execution ability",
+            "May miss domain-specific nuances"
+          ]
+        },
+        "model_info": {
+          "model_type": "baseline-rubric-v1",
+          "version": "hackathon-v1"
+        }
+      }
+    },
+    {
+      "id": 15,
+      "name": "hardware_dependent_risky",
+      "passed_schema": true,
+      "schema_errors": [],
+      "scores": {
+        "overall_score": 36,
+        "idea_strength": 40,
+        "technical_depth": 25,
+        "demo_clarity": 48,
+        "feasibility": 65,
+        "impact": 0
+      },
+      "expected_min_score": 30,
+      "expected_max_score": 65,
+      "score_in_range": true,
+      "should_fail": false,
+      "actually_failed": false,
+      "error_message": null,
+      "suspicious": [],
+      "raw_result": {
+        "success": true,
+        "result": {
+          "overall_score": 36,
+          "idea_strength": 40,
+          "technical_depth": 25,
+          "demo_clarity": 48,
+          "feasibility": 65,
+          "impact": 0,
+          "brutal_feedback": "Idea needs substantial rethinking or pivoting. Add more technical substance to stand out. Define a clearer demo or prototype goal. Articulate the problem and beneficiaries more clearly.",
+          "risks": [
+            "Technical complexity may be challenging",
+            "Data privacy/security considerations needed",
+            "Hardware dependencies add complexity"
+          ],
+          "mvp_plan": [
+            "Set up project structure and dependencies",
+            "Build core feature (one thing that works)",
+            "Create simple frontend/interface",
+            "Test the main user flow",
+            "Prepare demo and pitch"
+          ],
+          "what_to_build_first": [
+            "Validate the core problem with potential users",
+            "Research existing solutions and competitors",
+            "Define the smallest viable version",
+            "Sketch the user flow or architecture",
+            "Set up development environment"
+          ],
+          "judge_questions": [
+            "What problem are you solving and for whom?",
+            "How is this different from existing solutions?",
+            "What would you build next with more time?",
+            "How did you validate this is a real problem?",
+            "What was the biggest technical challenge?"
+          ],
+          "limitations": [
+            "Baseline heuristic scoring, not AI-powered analysis",
+            "Scores are estimates, not validated metrics",
+            "Does not account for team dynamics or execution ability",
+            "May miss domain-specific nuances"
+          ]
+        },
+        "model_info": {
+          "model_type": "baseline-rubric-v1",
+          "version": "hackathon-v1"
+        }
+      }
+    }
+  ]
+}
